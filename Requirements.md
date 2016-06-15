@@ -1,4 +1,3 @@
-### Requirements:
 - Users can register & login
 - Users can create, update & delete tasks
 - A user assign a date for each task
