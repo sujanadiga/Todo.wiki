@@ -1,5 +1,8 @@
 **Tasks to be done**
 * [x] Schema
-* [ ] Creating Model and write Migrations
+* [ ] Create Model
+* [ ] Write migrations
+* [ ] Write CRUD APIs
+* [ ] User login and authentication
 
 
